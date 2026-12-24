@@ -1,0 +1,33 @@
+#pragma ipa file
+#include "main/menu/MenuTemplate.hpp"
+
+int g_menuPartsColor[6] = {1, 7, 9, 2, 4, 5};
+
+THUMB void setupItemIcon32Layout2x3(menu::MenuItem* menuitem, int itemMaxCount, int active)
+{
+    static MENUITEM_DATA menu[] = {
+        {1, 2, 0x14, 0x0c, 0x68, 0x18},
+        {1, 2, 0x8c, 0x0c, 0x68, 0x18},
+        {1, 2, 0x14, 0x2c, 0x68, 0x18},
+        {1, 2, 0x8c, 0x2c, 0x68, 0x18},
+        {1, 2, 0x14, 0x4c, 0x68, 0x18},
+        {1, 2, 0x8c, 0x4c, 0x68, 0x18},
+        {0xff, 0xff, 0x00, 0x00, 0x00, 0x00},
+    };
+    menuitem->setMenuItem(menu, 2, 3, itemMaxCount);
+    menuitem->active_ = active;
+}
+
+THUMB void setupCharaRowLayout5x1(menu::MenuItem* menuitem, int itemMaxCount, int active)
+{
+    static MENUITEM_DATA menu[] = {
+        {1, 2, 0x14, 0x80, 0x20, 0x18},
+        {1, 2, 0x3c, 0x80, 0x20, 0x18},
+        {1, 2, 0x64, 0x80, 0x20, 0x18},
+        {1, 2, 0x8c, 0x80, 0x20, 0x18},
+        {1, 2, 0xb4, 0x80, 0x20, 0x18},
+        {0xff, 0xff, 0x00, 0x00, 0x00, 0x00},
+    };
+    menuitem->setMenuItem(menu, 5, 1, itemMaxCount);
+    menuitem->active_ = active;
+}

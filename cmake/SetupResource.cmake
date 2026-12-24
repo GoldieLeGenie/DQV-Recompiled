@@ -1,0 +1,7 @@
+file(SIZE "${ENGINE}" size)
+math(EXPR footer "${size} - 40")
+file(READ "${ENGINE}" magic OFFSET ${footer} LIMIT 8 HEX)
+if(magic STREQUAL "44515650434b3031")
+    message(FATAL_ERROR "Refusing to distribute a game with packed assets")
+endif()
+file(WRITE "${OUTPUT}" "101 RCDATA \"${ENGINE}\"\n")
