@@ -1,5 +1,7 @@
 <p align="center"><img src="icon/DragonQuestV.png" width="200" alt="Dragon Quest V PC icon"></p>
 
+<p align="center"><a href="https://ko-fi.com/goldiie"><img src="https://ko-fi.com/img/githubbutton_sm.svg" alt="Support me on Ko-fi"></a></p>
+
 # Dragon Quest V: native PC version
 
 *Dragon Quest V: Hand of the Heavenly Bride*, the Nintendo DS game, runs natively on Windows without an emulator. It is built from the game's decompilation: the game's own code compiled for the PC, with a PC layer for the window, HD rendering, sound, files and controls.
