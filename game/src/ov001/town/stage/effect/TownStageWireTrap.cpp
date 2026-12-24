@@ -17,6 +17,7 @@ DQV_OUTLINE int twn::TownPlayerManager::getPartyDrawCount()
 
 #pragma thumb on
 
+#ifndef DQV_NATIVE
 inline dss::Fix32::Fix32(fx32 v)
 {
     value = v;
@@ -41,6 +42,7 @@ inline bool dss::Fix32::operator<(const Fix32& o) const
 {
     return value < o.value;
 }
+#endif
 
 inline unsigned int ExcelBinaryData::getRecordCount()
 {
